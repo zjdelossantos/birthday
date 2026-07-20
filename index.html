@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Music Player -->
+    <div class="music-control">
+        <button id="musicBtn" class="music-btn">🎵 Play Music</button>
+        <audio id="bgMusic" loop>
+            <source src="The Walters -- I Love You So.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Introduction Section -->
+    <section id="intro" class="intro-section">
+        <div class="intro-content">
+            <h1 class="intro-title">Hey Beautiful... 💖</h1>
+            <p class="intro-text">I have something special to show you...</p>
+            <button id="startBtn" class="start-btn">✨ Begin Your Surprise ✨</button>
+        </div>
+        <div class="floating-hearts"></div>
+    </section>
+
+    <!-- Main Slideshow Section -->
+    <section id="slideshow" class="slideshow-section hidden">
+        <div class="slideshow-container">
+            <div class="slide fade">
+                <div class="photo-frame">
+                    <img class="photo-placeholder" src="https://res.cloudinary.com/dpxfbom0j/image/upload/v1784528316/508e59db-6008-4b25-827f-db7a347ad588_wtlmb5.jpg" alt="Photo 1">
+                </div>
+                <div class="caption">
+                    <h2>My Beautiful Girlfriend</h2>
+                    <p>Every moment with you is a treasure I hold dear to my heart 💕</p>
+                </div>
+            </div>
+
+            <div class="slide fade">
+                <div class="photo-frame">
+                    <img class="photo-placeholder" src="https://res.cloudinary.com/dpxfbom0j/image/upload/v1784528316/83d9f1a3-96b7-4948-b92e-0488b71e8093_ojdzyc.jpg" alt="Photo 2">
+                </div>
+                <div class="caption">
+                    <h2>The Love of My Life</h2>
+                    <p>You make every day brighter just by being in it 🌟</p>
+                </div>
+            </div>
+
+            <div class="slide fade">
+                <div class="photo-frame">
+                    <img class="photo-placeholder" src="https://res.cloudinary.com/dpxfbom0j/image/upload/v1784528316/9acd1bf1-d14e-41a8-80d9-1fc4255e3ce9_bozx46.jpg" alt="Photo 3">
+                </div>
+                <div class="caption">
+                    <h2>My Best Friend</h2>
+                    <p>Thank you for being my partner, my support, and my everything 🤗</p>
+                </div>
+            </div>
+
+            <div class="slide fade">
+                <div class="photo-frame">
+                    <img class="photo-placeholder" src="https://res.cloudinary.com/dpxfbom0j/image/upload/v1784528315/e5b87e8c-de95-4d79-8fa6-9131a0f901b5_wxef7n.jpg" alt="Photo 4">
+                </div>
+                <div class="caption">
+                    <h2>Happy Birthday!</h2>
+                    <p>May this year bring you all the happiness you deserve 🎂🎉</p>
+                </div>
+            </div>
+
+            <div class="slide fade">
+                <div class="photo-frame">
+                    <img class="photo-placeholder" src="https://res.cloudinary.com/dpxfbom0j/image/upload/v1784528316/4677431a-ce3a-498f-9662-4861738d354c_gkcapg.jpg" alt="Photo 5">
+                </div>
+                <div class="caption">
+                    <h2>I Love You Forever</h2>
+                    <p>You're the best thing that ever happened to me 💖</p>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+        </div>
+
+        <!-- Dots -->
+        <div class="dots-container">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+            <span class="dot" onclick="currentSlide(5)"></span>
+        </div>
+
+        <!-- Birthday Message -->
+        <div class="final-message">
+            <h1>🎂 Happy Birthday, My Love! 🎂</h1>
+            <p>You mean the world to me and I'm so grateful to have you in my life.</p>
+            <p>Here's to many more birthdays together! 💕</p>
+        </div>
+
+        <!-- Bible Verse -->
+        <div class="bible-verse">
+            <p class="verse-text">"You are altogether beautiful, my darling; there is no flaw in you."</p>
+            <p class="verse-reference">- Song of Songs 4:7</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
